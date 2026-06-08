@@ -1,0 +1,7 @@
+# Ignore massive datasets and training arrays
+backend/data/fraudTest.csv
+backend/data/*.npy
+
+# Ignore Node/Python system files
+frontend/node_modules/
+backend/__pycache__/
